@@ -10,6 +10,8 @@ timezone: Asia/Seoul
 permalink: /:year/:month/:title/
 # Email shown on the Contact page. Leave empty until chosen.
 contact_email: "allopen9371@daum.net"
+# Cusdis comments (cusdis.com). Comments show on posts once this is filled in.
+cusdis_app_id: ""
 plugins:
   - jekyll-feed
   - jekyll-seo-tag

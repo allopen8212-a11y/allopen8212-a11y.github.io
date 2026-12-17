@@ -11,6 +11,10 @@ This Privacy Policy explains what information is collected when you visit **Sage
 
 We do not ask you to create an account, and we do not collect your name, email address or other personal details unless you choose to email us. If you email us, we use your message only to reply to you.
 
+**Comments**
+
+Comments on posts are handled by Cusdis (cusdis.com). When you leave a comment, the name and comment you enter, and an email address if you choose to give one, are stored by Cusdis so the comment can be shown. Comments appear after we approve them.
+
 **Hosting**
 
 This site is hosted on GitHub Pages. GitHub may log technical information such as your IP address when you visit, as described in GitHub's own privacy statement.
