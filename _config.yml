@@ -9,7 +9,7 @@ lang: en
 timezone: Asia/Seoul
 permalink: /:year/:month/:title/
 # Email shown on the Contact page. Leave empty until chosen.
-contact_email: ""
+contact_email: "allopen9371@daum.net"
 plugins:
   - jekyll-feed
   - jekyll-seo-tag
