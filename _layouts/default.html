@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="{{ site.lang | default: 'en' }}">
+<head>
+{% include head.html %}
+</head>
+<body>
+<header class="site-header">
+  <div class="wrap">
+    <a class="brand" href="{{ '/' | relative_url }}">
+      <span class="seal" aria-hidden="true">史</span>
+      <span>
+        <span class="brand-name">{{ site.title }}</span>
+        <span class="brand-tag">{{ site.tagline }}</span>
+      </span>
+    </a>
+    <nav>
+      <a href="{{ '/' | relative_url }}">Stories</a>
+      <a href="{{ '/about/' | relative_url }}">About</a>
+      <a href="{{ '/contact/' | relative_url }}">Contact</a>
+    </nav>
+  </div>
+</header>
+<main class="wrap">
+{{ content }}
+</main>
+<footer class="site-footer">
+  <div class="wrap">
+    <p>&copy; {{ 'now' | date: '%Y' }} {{ site.title }}. Stories retold for fans; not affiliated with any broadcaster.</p>
+    <p>
+      <a href="{{ '/about/' | relative_url }}">About</a> ·
+      <a href="{{ '/privacy/' | relative_url }}">Privacy Policy</a> ·
+      <a href="{{ '/contact/' | relative_url }}">Contact</a> ·
+      <a href="{{ '/feed.xml' | relative_url }}">RSS</a>
+    </p>
+  </div>
+</footer>
+</body>
+</html>

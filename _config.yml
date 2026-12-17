@@ -1,0 +1,21 @@
+title: Sageuk Secrets
+tagline: The unofficial stories behind Korean historical dramas
+description: >-
+  Fun, well-sourced legends and little-known stories behind Korean historical
+  dramas (sageuk), written for international K-drama fans.
+url: "https://allopen8212-a11y.github.io"
+baseurl: ""
+lang: en
+timezone: Asia/Seoul
+permalink: /:year/:month/:title/
+# Email shown on the Contact page. Leave empty until chosen.
+contact_email: ""
+plugins:
+  - jekyll-feed
+  - jekyll-seo-tag
+  - jekyll-sitemap
+exclude:
+  - README.md
+  - Gemfile
+  - Gemfile.lock
+  - vendor
