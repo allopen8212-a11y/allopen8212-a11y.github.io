@@ -4,8 +4,14 @@ title: "The Woman Who Bought a Dream: The Silla Legend Behind K-Drama Munmu"
 description: "Before King Munmu was born, his mother bought her sister’s dream for a silk skirt. Here is the Silla legend behind the new K-drama Munmu."
 date: 2026-12-17 16:00:00 +0900
 drama: Munmu
+image: /assets/images/woman-who-bought-a-dream.jpg
 tags: [Munmu K-drama, Korean history, Silla, Kim Yu-sin, Kim Chun-chu, Queen Munmyeong, Samguk Yusa, Korean legends, historical K-drama]
 ---
+<figure class="post-figure">
+  <img src="{{ '/assets/images/woman-who-bought-a-dream.jpg' | relative_url }}" width="1440" height="810" alt="Illustration of two sisters in early Silla dress kneeling on a reed mat by a small oil lamp. The younger holds out a folded crimson silk skirt, and a full moon shines over tiled roofs outside the window.">
+  <figcaption>Munhui offers her silk skirt to buy her sister’s dream. Illustration created with AI for Sageuk Secrets.</figcaption>
+</figure>
+
 ## A royal family that began with a dream
 
 If you’ve started watching *Munmu*, KBS’s new epic about the Silla prince who became King Munmu, you’ve already met his father, Kim Chun-chu, and the general Kim Yu-sin. But the story of how Munmu came to exist starts somewhere much smaller: two sisters, one strange dream, and a silk skirt.
@@ -66,6 +72,11 @@ Why would a story like this be kept at all? My own reading is that it makes a ro
 We don’t yet know how much of this legend the drama will show. But it changes how you see the characters. Kim Yu-sin isn’t only a general; in the old stories, he’s also a brother willing to stage a scandal to tie his family to the throne. And Kim Beop-min, the hero of *Munmu*, is the son of a woman who bought her future for the price of a skirt.
 
 Beop-min’s own story is just as striking. He ruled Silla through the long wars of the late 7th century, the period the drama covers. When he died, his ashes were laid on a rock off the east coast, because he wanted to keep guarding his kingdom from the sea. That legend deserves its own post, so stay tuned.
+
+<figure class="post-figure">
+  <img src="{{ '/assets/images/munmu-underwater-tomb.jpg' | relative_url }}" width="1200" height="795" loading="lazy" alt="Rocky islet just off a pebble beach on Korea's east coast, known as the underwater tomb of King Munmu.">
+  <figcaption>The rocks off Korea’s east coast known as King Munmu’s underwater tomb. Photo: vatar/편성재, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a>, via <a href="https://commons.wikimedia.org/wiki/File:Underwater_Tomb_of_King_Munmu.jpeg">Wikimedia Commons</a>.</figcaption>
+</figure>
 
 Have you started *Munmu* yet? Tell me in the comments which character you’d like to read about next.
 
