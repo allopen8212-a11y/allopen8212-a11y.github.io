@@ -13,7 +13,7 @@ layout: default
     {% if post.drama %}<p class="kicker">{{ post.drama }}</p>{% endif %}
     <h2><a href="{{ post.url | relative_url }}">{{ post.title }}</a></h2>
     <p class="meta">{{ post.date | date: "%B %-d, %Y" }}</p>
-    <p>{{ post.excerpt | strip_html | truncatewords: 40 }}</p>
+    <p>{{ post.description | default: post.excerpt | strip_html | truncatewords: 40 }}</p>
   </li>
   {% endfor %}
 </ul>
