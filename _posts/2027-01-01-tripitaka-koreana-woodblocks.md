@@ -8,7 +8,7 @@ image: /assets/images/tripitaka-koreana-woodblocks.jpg
 tags: [Sacred Jewel K-drama, Korean history, Goryeo, Tripitaka Koreana, Haeinsa, Ganghwa Island, Mongol invasions of Korea, Korean Buddhism]
 ---
 <figure class="post-figure">
-  <img src="{{ '/assets/images/tripitaka-koreana-woodblocks.jpg' | relative_url }}" width="900" height="600" alt="Illustration of a Goryeo carving workshop by the sea: shaven-headed monks carve scripture into wooden blocks on low benches while workers in white robes carry in long boards.">
+  <img src="{{ '/assets/images/tripitaka-koreana-woodblocks.jpg' | relative_url }}" width="1440" height="810" alt="Illustration of a Goryeo carving workshop by the sea: shaven-headed monks carve scripture into wooden blocks on low benches while workers in white robes and black headcloths carry in long boards.">
   <figcaption>Goryeo, around 1240: monks carve the Tripitaka woodblocks while workers carry in fresh boards. Illustration created with AI for Sageuk Secrets.</figcaption>
 </figure>
 
